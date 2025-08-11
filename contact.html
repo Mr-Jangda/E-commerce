@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Mr_Jangda</title>
+  <style>
+    body {
+      background-color: rgb(255, 244, 244);
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+    }
+
+    #logo {
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      width: 100px;
+    }
+
+    nav {
+      padding: 20px 40px;
+      margin-top: 30px;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: #000;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: rgb(255, 53, 53);
+    }
+
+    .contact-section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .contact-section h2 {
+      font-size: 32px;
+      color: #c0392b;
+      margin-bottom: 10px;
+    }
+
+    .contact-section p {
+      font-size: 18px;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    form {
+      width: 100%;
+      max-width: 600px;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      resize: none;
+    }
+
+    button {
+      padding: 12px 30px;
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #c0392b;
+    }
+
+    .contact-details {
+      margin-top: 30px;
+      font-size: 16px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <img src="logo.png" id="logo" alt="Logo">
+
+  <nav>
+    <ul>
+      <li><a href="home.html">🏠 Home</a></li>
+      <li><a href="about.html">👤 About</a></li>
+      <li><a href="shopping.html">🛒 Shopping</a></li>
+      <li><a href="contact.html" class="active">📞 Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Drop me a message and I’ll get back to you soon!</p>
+
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-details">
+      <p>Email: puneetkumar191006@gmail.com</p>
+      <p>Instagram: @mr_jangda_</p>
+    </div>
+  </section>
+
+</body>
+</html>
